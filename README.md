@@ -32,7 +32,7 @@ A team project exploring machine learning for suspicious transaction detection a
 
 | Project | Focus |
 |---|---|
-| [Jaipur Extreme Temperature Modeling](https://github.com/Manan-Paliwal/jaipur-extreme-temperature-m) | Next-day temperature prediction, chronological validation, and ensemble modeling |
+| [Jaipur Extreme Temperature Modeling](https://github.com/Manan-Paliwal/jaipur-temperature-prediction) | Next-day temperature prediction, chronological validation, and ensemble modeling |
 | [Telco Customer Churn Prediction](https://github.com/Manan-Paliwal/telco-customer-churn-prediction) | Classification, evaluation, and business interpretation |
 | [Movie Recommendation System](https://github.com/Manan-Paliwal/04-AI-Based-Recommendation-System) | Content-based retrieval using genre vectors and cosine similarity |
 | [Customer Segmentation](https://github.com/Manan-Paliwal/03-Customer-Segmentation-Dashboard) | Unsupervised learning and customer analysis |
