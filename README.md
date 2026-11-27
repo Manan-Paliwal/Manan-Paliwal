@@ -1,46 +1,67 @@
-# Hi, I'm Manan Paliwal 👋
+# Manan Paliwal
 
-**Computer Science undergraduate (AI & ML) · Deep Learning · Computer Vision · Applied Machine Learning**
+**AI & Machine Learning undergraduate | Deep Learning | Computer Vision | Applied AI**
 
-I build machine-learning systems, compare models through reproducible experiments, and work on problems at the intersection of **computer vision, medical imaging, and financial-risk analytics**. I'm currently expanding into **vision-language models (VLMs)** and multimodal AI.
+B.Tech (Artificial Intelligence & Machine Learning), **BIT Mesra, Jaipur Campus** · Expected graduation: 2027
 
-📍 Jaipur, India &nbsp;|&nbsp; 🎓 B.Tech in Computer Science (AI & ML), expected 2027 &nbsp;|&nbsp; 🔬 Interested in AI/ML research internships
+I develop and evaluate machine-learning systems, with an emphasis on experimental design, model evaluation, and reproducibility. My current interests include medical image analysis, representation learning, vision-language models, and the foundations of world models.
 
-## What I'm working on
+## Featured research
 
-- **[ResNet50 vs DenseNet121 — ISIC 2019](https://github.com/Manan-Paliwal/resnet50-densenet121-isic2019):** published notebooks and results comparing training from scratch with transfer learning and fine-tuning for eight-class skin-lesion classification. *Research experiments continue.*
-- **Shadow Trace:** a **Mule Account Detection & Money-Hopping Risk System** combining supervised learning and anomaly detection for transaction-risk analysis. *Repository to be published.*
-- **Vision-language models:** learning multimodal architectures, image-text alignment, and evaluation methods as a foundation for future research.
+### [ResNet50 vs. DenseNet121 — ISIC 2019](https://github.com/Manan-Paliwal/resnet50-densenet121-isic2019)
 
-## Selected public projects
+An ongoing comparative study of eight-class dermoscopic image classification using PyTorch and TorchVision.
 
-| Project | What it demonstrates | Stack |
-| :-- | :-- | :-- |
-| [**ResNet50 vs DenseNet121 — ISIC 2019**](https://github.com/Manan-Paliwal/resnet50-densenet121-isic2019) | Research experiments comparing CNN backbones, training strategies, and per-class evaluation | PyTorch, ResNet50, DenseNet121 |
-| [**Jaipur Extreme Temperature Modeling**](https://github.com/Manan-Paliwal/jaipur-extreme-temperature-m) | Time-aware, next-day temperature prediction; feature engineering, model comparison, and ensemble evaluation | Python, Pandas, scikit-learn |
-| [**Telco Customer Churn Prediction**](https://github.com/Manan-Paliwal/telco-customer-churn-prediction) | End-to-end classification pipeline, evaluation, and business interpretation | Python, scikit-learn |
-| [**Movie Recommendation System**](https://github.com/Manan-Paliwal/04-AI-Based-Recommendation-System) | Content-based recommendations using genre vectors and cosine similarity | Python, Pandas, scikit-learn |
-| [**Customer Segmentation**](https://github.com/Manan-Paliwal/03-Customer-Segmentation-Dashboard) | Unsupervised clustering and exploratory customer analysis | Python, K-Means |
-| [**House Price Prediction**](https://github.com/Manan-Paliwal/01-House-Price-Prediction) | Regression baseline, data cleaning, and feature preparation | Python, scikit-learn |
+- Six completed experiments across training from scratch, ImageNet transfer learning, fine-tuning, and augmentation.
+- 25,331 images with lesion-aware splitting and a shared internal test set of 3,808 images.
+- Best recorded test macro F1: **50.15%** (DenseNet121 transfer).
+- Best recorded test accuracy: **66.12%** (ResNet50 transfer with augmentation).
+- Published experiment notebooks, aggregate results, learning curves, confusion matrices, and an audit covering leakage checks, per-class performance, uncertainty, and limitations.
 
-> The computer-vision research repository is now public. Shadow Trace's repository will be linked when it is ready for publication.
+[Explore the repository](https://github.com/Manan-Paliwal/resnet50-densenet121-isic2019) · [Read the research audit](https://github.com/Manan-Paliwal/resnet50-densenet121-isic2019/blob/main/results/Model%20Comparison%20Results/research-audit.md)
+
+These are internal test results from the documented experiments, not evidence of clinical validity.
+
+## Other project work
+
+### Shadow Trace — Mule Account Detection & Money-Hopping Risk System
+
+A team project exploring machine learning for suspicious transaction detection and financial-risk analysis. The implementation is not publicly available; the codebase is intended to remain private for now.
+
+### Selected public projects
+
+| Project | Focus |
+|---|---|
+| [Jaipur Extreme Temperature Modeling](https://github.com/Manan-Paliwal/jaipur-extreme-temperature-m) | Next-day temperature prediction, chronological validation, and ensemble modeling |
+| [Telco Customer Churn Prediction](https://github.com/Manan-Paliwal/telco-customer-churn-prediction) | Classification, evaluation, and business interpretation |
+| [Movie Recommendation System](https://github.com/Manan-Paliwal/04-AI-Based-Recommendation-System) | Content-based retrieval using genre vectors and cosine similarity |
+| [Customer Segmentation](https://github.com/Manan-Paliwal/03-Customer-Segmentation-Dashboard) | Unsupervised learning and customer analysis |
+
+## Experience
+
+| Role | Organization | Period |
+|---|---|---|
+| AI/ML Intern | LinuxWorld Informatics Pvt. Ltd., Jaipur | May – June 2026 |
+| Python & AI/ML Trainer | Regional College for Education Research & Technology, Jaipur | June – August 2026 |
 
 ## Technical toolkit
 
-**Languages:** Python · C · Java  
-**Machine learning:** scikit-learn · XGBoost · Classification & regression · Feature engineering · Model evaluation  
-**Deep learning:** PyTorch · CNNs · ResNet · DenseNet · Transfer learning  
-**Data & visualization:** NumPy · Pandas · Matplotlib · Seaborn  
-**Workflow:** JupyterLab · Git · GitHub · Anaconda
+- **Programming:** Python, C, Java
+- **Deep learning:** PyTorch, TorchVision, CNNs, transfer learning, fine-tuning
+- **Machine learning:** scikit-learn, XGBoost, Isolation Forest, feature engineering, model evaluation, probability calibration, SHAP
+- **Data and visualization:** NumPy, Pandas, Matplotlib, Seaborn
+- **Compute and workflow:** Apple MPS, NVIDIA CUDA, JupyterLab, Git, GitHub, Anaconda
 
-## Experience & interests
+## Research interests and current learning
 
-- **Python / AI & ML instruction:** experience teaching programming and applied machine-learning concepts, including work with **LinuxWorld Informatics, Jaipur**.
-- **Research interests:** computer vision, medical image analysis, vision-language models, multimodal learning, model robustness, and explainable AI.
-- **Approach:** establish baselines, evaluate beyond accuracy, document limitations, and make experiments easier to understand and reproduce.
+- Computer vision and medical image analysis
+- Representation learning and latent-space modeling
+- Vision-language models and multimodal learning
+- World models: encoders, recurrent architectures, and reinforcement-learning foundations
+- Model robustness, explainability, and reproducible experimental evaluation
 
 ## Connect
 
-[**LinkedIn**](https://www.linkedin.com/in/manan-paliwal) · [**GitHub**](https://github.com/Manan-Paliwal)
+[LinkedIn](https://www.linkedin.com/in/manan-paliwal) · [GitHub](https://github.com/Manan-Paliwal)
 
-*Open to research collaborations and internship opportunities in AI, machine learning, computer vision, and multimodal AI.*
+Based in Jaipur, India. Open to AI/ML research internships and collaborations.
