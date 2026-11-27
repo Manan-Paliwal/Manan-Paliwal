@@ -36,6 +36,7 @@ A team project exploring machine learning for suspicious transaction detection a
 | [Telco Customer Churn Prediction](https://github.com/Manan-Paliwal/telco-customer-churn-prediction) | Classification, evaluation, and business interpretation |
 | [Movie Recommendation System](https://github.com/Manan-Paliwal/04-AI-Based-Recommendation-System) | Content-based retrieval using genre vectors and cosine similarity |
 | [Customer Segmentation](https://github.com/Manan-Paliwal/03-Customer-Segmentation-Dashboard) | Unsupervised learning and customer analysis |
+| [Data Science & ML Foundations](https://github.com/Manan-Paliwal/data-science-ml-foundations) | Nine consolidated practical learning modules |
 
 ## Experience
 
